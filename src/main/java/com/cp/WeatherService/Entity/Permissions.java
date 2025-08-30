@@ -1,0 +1,8 @@
+package com.cp.WeatherService.Entity;
+
+public enum Permissions {
+
+    WEATHER_READ,
+    WEATHER_WRITE,
+    WEATHER_DELETE
+}
